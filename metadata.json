@@ -1,0 +1,8 @@
+{
+  "name": "SMMATICS — Architectural Luxury Atelier",
+  "description": "Multi-category architectural luxury e-commerce storefront and RBAC-protected administrative security console spanning Sanctuary, Companions, Atelier, and Bespoke collections.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
